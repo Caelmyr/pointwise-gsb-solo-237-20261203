@@ -1,0 +1,29 @@
+# DelayAtlas
+
+DelayAtlas reconstructs spatially resolved spectra from stepped optical path difference (OPD) interferograms. Every location in the detector grid has its own observed intensity sequence. The workbench decodes delay and visit directly from optical marks in the originals, reconstructs the positive wavenumber spectrum, and keeps the original observations needed to check a line, band, or comparison.
+
+## Run
+
+```sh
+docker compose up --build --wait
+```
+
+Open [DelayAtlas](http://127.0.0.1:20640/) and click **Open teaching interferograms**. The named Compose volume keeps originals, observations and saved findings when a container is replaced. Set `DELAYATLAS_HOST_PORT` if that local port is in use. For deterministic installation with already downloaded Python 3.11 Linux wheels, place the versions from `requirements.lock` in `.wheelhouse/`. A regular Docker build resolves the same lock if that directory contains no wheels.
+
+The six teaching visits are deterministic synthetic detector images with original RGB marks and separate native coverage masks. They simulate normal split filters, a coarse repeat, a reference scale change, swapped sample sectors, missing detector observations and a shifted independent optical return. No experimental image collection is included.
+
+## Make a measurement
+
+1. Select an **Optical visit** on the left and a native capture from that visit. **Read optical path from the original stage card** shows the signed path, visit number and original mark support. **Audit captured OPD sweep** checks ordered increments and whether the detector sites were observed through the full sweep.
+2. Use **Inspect the native interferogram** or **Reconstruct the positive spectrum** at a detector site by choosing coordinates on the right or clicking the source. A position with missing observations remains unavailable to the ordinary transform. The covered exercise deliberately drops four delays at detector column 30, row 43.
+3. A band map reconstructs modulation across a real detector region. Use **Attribute two bands** to inspect the original positions and connected zones where a band dominates a competitor. Unsupported pixels remain hatched. Calibrate with a known fitting reference and a separate known line as a check. In the reference teaching visit these sit at (22, 27) and (68, 27).
+4. Compare full and shortened apertures at (48, 43) to see the change in distinguishable lines at fixed step. **Witness aliasing** compares the split-filter and coarse visits at (30, 43). **Verify phase and modulation** compares split filters with the shifted independent return.
+5. Click **Save finding** to retain the calculation. Open **Saved findings** for original-linked tables, numeric detector grids, image and trace downloads, or **Reproduce from captures**. **Exchange** exports chosen findings together with the original photo and mask bytes for verification or restore.
+
+## Input and measurement boundaries
+
+A native capture is one 8-bit PNG, TIFF, JPEG, or WebP image plus an optional one-bit or grayscale support image. Its support geometry must match the oriented photo. Originals uploaded independently or in the **Exchange** intake ZIP use the same readers. The intake example defines the manifest fields and expects PNG, TIFF or JPEG archive members together with each capture timestamp. Single photos can be up to 18 MiB and 750,000 detector pixels. An intake archive accepts up to 42 originals subject to 40 MiB compressed, 56 MiB expanded, 14 MiB per member and five million decoded detector pixels. The batch cap is 256 originals. Ordinary transform expects between 9 and 42 uniform steps per visit. For a spatial transform select at most 12,000 native pixels.
+
+The stage uses two cyan endpoints, 19 native colour cells and four unoccluded fiducials. The word has ten low-bit-first signed two’s complement delay ticks of 0.125 µm each, two acquisition role bits, five nonzero visit ID bits and two interleaved parity bits. Role values 0–3 represent science, reference, repeat and support. The parity bits are the sums modulo two of the even- and odd-indexed payload bits respectively. For the teaching protocol the lower and upper marker colours are RGB (30, 50, 88) and (242, 123, 31). Cyan endpoints are (75, 245, 221). The fiducials read top-left red (237, 55, 74), top-right green (50, 205, 118), bottom-left blue (67, 138, 249) and bottom-right amber (239, 203, 61) in the same native coordinate grid. The visible optical code supplies signed OPD. Image titles, timestamps and the independent detector length scale do not supply OPD. Upload a source already imaged with the supported optical card geometry. The workbench will report unrecognised cards rather than invent an order.
+
+The approximation uses grayscale detector digital numbers (the mean of native RGB channels), removes weighted DC and evaluates a Hann or rectangular discrete Fourier transform. Signal amplitude at positive wavenumbers is in detector digital numbers. Frequencies are cycles per micrometre of **optical** path, and phase is relative to signed OPD zero. The independent spectral aperture is approximately `1/(sample count × recorded step)`. Denser FFT display samples do not make real optical lines narrower. Measured peak widths use half prominence, which can differ from half-height width in a blended spectrum. The band map models monochrome modulation while preserving native detector coordinates and source support. The tool expects a uniform step and a common detector grid and does not estimate unknown optical delay, infer missing values, compensate arbitrary camera distortion, or certify physical hardware calibration. For the Fourier-transform spectroscopy convention and relationship between sampling, finite path and spectral resolution, see [NIST Introduction to Fourier Transform Spectroscopy](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir86-3339.pdf#page=13).

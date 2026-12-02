@@ -1,0 +1,16 @@
+name: delayatlas-240
+services:
+  workbench:
+    build: .
+    image: delayatlas:240
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${DELAYATLAS_HOST_PORT:-20640}:8080"
+    environment:
+      DELAYATLAS_DATA: /data
+      OPENBLAS_NUM_THREADS: '1'
+    volumes:
+      - original-scans:/data
+volumes:
+  original-scans:
