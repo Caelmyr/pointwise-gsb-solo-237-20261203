@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 data/
 .venv/
+
+# analysis scratch: installed wheels and generated workbench data root
+analysis/pylibs/
+analysis/receiver-workspace/

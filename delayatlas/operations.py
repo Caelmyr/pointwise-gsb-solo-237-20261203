@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from . import colour, colour_change, cover, contours, cube, lineaments, native_check, optical_quality, planning, quality, reflectance, registration, render, scale, scans, spectra, stage, texture, transects
+from . import colour, colour_change, cover, contours, cube, lineaments, native_check, optical_quality, planning, quality, receiver_watch, reflectance, registration, render, scale, scans, spectra, stage, texture, transects
 from .store import hash_data, json_text
 from .values import InputError, mapping, record_id, sequence
 
@@ -59,6 +59,15 @@ TOOLS = OrderedDict([
                                  cube.spatial_origin,AREA|COORDINATE|{"first_lower_per_um":.51,"first_upper_per_um":.61,
                                  "second_lower_per_um":.20,"second_upper_per_um":.28,"minimum_modulation_dn":18,
                                  "minimum_dominance":1.45}, "warm","normalized band contrast",1)),
+    ("receiver-card", Operation("Issue mixed receiver redo card with swap and guide margins", "Spatial spectrum",9,42,"point",
+                                receiver_watch.receiver_card,
+                                {"window":"hann","receiver_fraction_left":11/14,
+                                 "label_per_um":.24,"left_guide_per_um":.37,"right_guide_per_um":.52},
+                                "selection","detector DN",1)),
+    ("receiver-return", Operation("Re-read mixed receiver return and re-sign the swap", "Spatial spectrum",9,42,"point",
+                                  receiver_watch.receiver_return,
+                                  {"window":"hann","label_per_um":.24,"left_guide_per_um":.37,"right_guide_per_um":.52},
+                                  "selection","detector DN",1)),
     ("reference-calibration", Operation("Fit OPD scale and verify an independent reference line", "Spectral qualification",9,42,"none",
                                         spectra.reference_calibration,SPECTRAL|{"fit_x":22,"fit_y":27,"check_x":68,"check_y":27,
                                         "known_fit_per_um":.47,"known_check_per_um":.375,"verification_tolerance_per_um":.008},

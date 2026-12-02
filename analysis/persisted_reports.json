@@ -1,0 +1,1697 @@
+[
+ {
+  "id": "3bd160863ba04298ae9da955472225e1",
+  "operation": "receiver-return",
+  "report": {
+   "captures": [
+    {
+     "capture_time": "2026-12-03T00:19:00+00:00",
+     "id": "1c7b410f9e624c81b9e9bfaf9f0ab6e0",
+     "name": "Composite teaching 19 · 01"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:01+00:00",
+     "id": "17519b3460a248d4b650dbc3af3fb449",
+     "name": "Composite teaching 19 · 02"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:02+00:00",
+     "id": "81109ddc644d470bad45c6cf7f67de56",
+     "name": "Composite teaching 19 · 03"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:03+00:00",
+     "id": "7d0a211e589f4f1e8bdac056021cea07",
+     "name": "Composite teaching 19 · 04"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:04+00:00",
+     "id": "60aeff9735d4460aaf33b1f5bcf503a4",
+     "name": "Composite teaching 19 · 05"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:05+00:00",
+     "id": "464f0cda0ec6476286b0e6daa26b3ae1",
+     "name": "Composite teaching 19 · 06"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:06+00:00",
+     "id": "fbb1c7966999451ba530ff43c39da53d",
+     "name": "Composite teaching 19 · 07"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:07+00:00",
+     "id": "2d44ae14fec34fcd89828a00fd032fe2",
+     "name": "Composite teaching 19 · 08"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:08+00:00",
+     "id": "1e90c50fecce4b4f953c87da730d67cd",
+     "name": "Composite teaching 19 · 09"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:09+00:00",
+     "id": "ba73e2113fd24f3db14a6a34cb596a15",
+     "name": "Composite teaching 19 · 10"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:10+00:00",
+     "id": "5738be925e224e9fb6106ee0dcb51e8c",
+     "name": "Composite teaching 19 · 11"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:11+00:00",
+     "id": "6c73e38676d2497d9cc1523283f75493",
+     "name": "Composite teaching 19 · 12"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:12+00:00",
+     "id": "6984d4fee08d4819bea5469733556142",
+     "name": "Composite teaching 19 · 13"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:13+00:00",
+     "id": "fdc9f10e2de44675af9a758f1ddebf25",
+     "name": "Composite teaching 19 · 14"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:14+00:00",
+     "id": "2fd0482559674b5bacdca85ef62260b0",
+     "name": "Composite teaching 19 · 15"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:15+00:00",
+     "id": "c016c7ba4a184bf095a5b5842bb00a44",
+     "name": "Composite teaching 19 · 16"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:16+00:00",
+     "id": "ac06957c302149dd8dce7d1457703b1f",
+     "name": "Composite teaching 19 · 17"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:17+00:00",
+     "id": "e5153942bf8946c690525ac5569cd1db",
+     "name": "Composite teaching 19 · 18"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:18+00:00",
+     "id": "52f0d9b2e00342eab7887811638fe512",
+     "name": "Composite teaching 19 · 19"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:19+00:00",
+     "id": "6c9d4707cd014eeab485ea2d364e3ef3",
+     "name": "Composite teaching 19 · 20"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:20+00:00",
+     "id": "6f3f8a5ea9a54695a9e1d105d9977d51",
+     "name": "Composite teaching 19 · 21"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:21+00:00",
+     "id": "2920400efef84b5387467ec8ba64eb58",
+     "name": "Composite teaching 19 · 22"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:22+00:00",
+     "id": "baf4c69957c84e889e34b5583f83426f",
+     "name": "Composite teaching 19 · 23"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:23+00:00",
+     "id": "ff9acd7b851c4257acde2625fba4d15e",
+     "name": "Composite teaching 19 · 24"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:24+00:00",
+     "id": "ee3a45d3afa14e4e9a32e22da80ddb84",
+     "name": "Composite teaching 19 · 25"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:25+00:00",
+     "id": "3ac978b5c750408fbba36712aaedeedc",
+     "name": "Composite teaching 19 · 26"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:26+00:00",
+     "id": "9a227be39be24b8880e88457c7b844dd",
+     "name": "Composite teaching 19 · 27"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:27+00:00",
+     "id": "92dc839a7b7945db86efd912ec112564",
+     "name": "Composite teaching 19 · 28"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:28+00:00",
+     "id": "dc60faad3db54b91b03b9a7a95fb799b",
+     "name": "Composite teaching 19 · 29"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:29+00:00",
+     "id": "25d59e549570431387eafebf9f6d534c",
+     "name": "Composite teaching 19 · 30"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:30+00:00",
+     "id": "31c92e2be4344efc9eab7e75aa20e5b0",
+     "name": "Composite teaching 19 · 31"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:31+00:00",
+     "id": "7c54d0affc254150b52b1051d88194d5",
+     "name": "Composite teaching 19 · 32"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:32+00:00",
+     "id": "396f9f7d19154be3820e61685492fa29",
+     "name": "Composite teaching 19 · 33"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:33+00:00",
+     "id": "3db16d12293b44639dfda8802e9891de",
+     "name": "Composite teaching 19 · 34"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:34+00:00",
+     "id": "fd49750cf16c48509de6a4bce38d4be4",
+     "name": "Composite teaching 19 · 35"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:35+00:00",
+     "id": "36832f45f7554f039d9befc9ac5e84ba",
+     "name": "Composite teaching 19 · 36"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:36+00:00",
+     "id": "ce3df8ef1bdf4150acb8a27b61b17e43",
+     "name": "Composite teaching 19 · 37"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:37+00:00",
+     "id": "64daf56bee844c27847e3cfa8976203b",
+     "name": "Composite teaching 19 · 38"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:38+00:00",
+     "id": "9905be30d01e4b8d83227e9ec20e862c",
+     "name": "Composite teaching 19 · 39"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:39+00:00",
+     "id": "5a0f8b4421cc4627b05b720936fe2286",
+     "name": "Composite teaching 19 · 40"
+    },
+    {
+     "capture_time": "2026-12-03T00:19:40+00:00",
+     "id": "d995c1d0f2024f278a7b36792b3c964a",
+     "name": "Composite teaching 19 · 41"
+    }
+   ],
+   "card_wavenumbers_per_um": {
+    "label": 0.24,
+    "left_guide": 0.37,
+    "right_guide": 0.52
+   },
+   "default_layer": "selection",
+   "eligibility": {
+    "eligible": true
+   },
+   "guide_fraction_bands": {
+    "from_left_guide": [
+     0.81907,
+     0.861074
+    ],
+    "from_right_guide": [
+     0.837776,
+     0.845689
+    ]
+   },
+   "legend": "Return fraction comes only from same-original tap gray codes with the dark point removed. The signed label is re-signed at this return's own fraction; a card drafted at another fraction is not evidence for this receiver.",
+   "mixed_receiver_reading": {
+    "label_phase_deg": 0.0,
+    "left_guide_dn": 33.58188,
+    "native_x": 48,
+    "native_y": 43,
+    "right_guide_dn": 6.32675,
+    "signed_label_dn": 19.20824
+   },
+   "statistics": {
+    "fraction_half_code_band": [
+     0.835938,
+     0.85098
+    ],
+    "guide_fraction_bands_corroborate_taps": true,
+    "left_guide_dn": 33.5819,
+    "observed_fraction_left": 0.84375,
+    "observed_label_clears_14_dn_with_half_code": true,
+    "observed_signed_label_dn": 19.20824,
+    "right_guide_dn": 6.3268,
+    "scan_id": 19,
+    "swap_verdict": "in-place-only",
+    "weak_guide_dn": 6.3268,
+    "weak_guide_reaches_16_dn": false,
+    "worst_case_label_magnitude_at_this_fraction_dn": 16.8125
+   },
+   "tap_evidence": {
+    "codes": {
+     "dark_tap": 30,
+     "left_light_tap": 138,
+     "right_light_tap": 50
+    },
+    "fraction_band": [
+     0.835938,
+     0.85098
+    ],
+    "fraction_left": 0.84375
+   },
+   "title": "Re-read mixed receiver return and re-sign the swap",
+   "unit": "detector DN"
+  }
+ },
+ {
+  "id": "80c6f3fa87434dc692910188b182ee9b",
+  "operation": "receiver-return",
+  "report": {
+   "captures": [
+    {
+     "capture_time": "2026-12-03T00:17:00+00:00",
+     "id": "3dd4e8c2668e436aa0227c0df4fe4c10",
+     "name": "Composite teaching 17 · 01"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:01+00:00",
+     "id": "e2eeca0aa5c14b8eabc548a420eab604",
+     "name": "Composite teaching 17 · 02"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:02+00:00",
+     "id": "d5bf68d04aac41d085d5ec91cdab6999",
+     "name": "Composite teaching 17 · 03"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:03+00:00",
+     "id": "209cf2def6574f89b1baefa44aefefea",
+     "name": "Composite teaching 17 · 04"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:04+00:00",
+     "id": "b3f570f2830c45d6b07c2a63aaa84a78",
+     "name": "Composite teaching 17 · 05"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:05+00:00",
+     "id": "9f5f78bcb1554bd5bd92057526f50c3d",
+     "name": "Composite teaching 17 · 06"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:06+00:00",
+     "id": "0b4a21497e2d4c4aae44eda1c25008e3",
+     "name": "Composite teaching 17 · 07"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:07+00:00",
+     "id": "1d2628604bfa49fcbeb991bd92b4e6ea",
+     "name": "Composite teaching 17 · 08"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:08+00:00",
+     "id": "f16bea3060d94b09a35fc46b3ae87942",
+     "name": "Composite teaching 17 · 09"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:09+00:00",
+     "id": "1eca11a6c072407ea151befe62b1f9b8",
+     "name": "Composite teaching 17 · 10"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:10+00:00",
+     "id": "94684327963f4a02a6eef6a6e8291edd",
+     "name": "Composite teaching 17 · 11"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:11+00:00",
+     "id": "e2305ba0a1db473eb33d6ff10a8b7562",
+     "name": "Composite teaching 17 · 12"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:12+00:00",
+     "id": "53859abbdde44a88a39f8d7eed4a4f2b",
+     "name": "Composite teaching 17 · 13"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:13+00:00",
+     "id": "c5adccddd3694bab842266d690b4643b",
+     "name": "Composite teaching 17 · 14"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:14+00:00",
+     "id": "7dde274976b14916b098503bbe38039e",
+     "name": "Composite teaching 17 · 15"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:15+00:00",
+     "id": "a57eed7be7fe4eb38f3a8ef51461e13b",
+     "name": "Composite teaching 17 · 16"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:16+00:00",
+     "id": "eb492d15b1a4483b808bc510ad0b6bf1",
+     "name": "Composite teaching 17 · 17"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:17+00:00",
+     "id": "4011a3b5666c437d808eaccd41f43039",
+     "name": "Composite teaching 17 · 18"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:18+00:00",
+     "id": "8f70dfba0672418fb38b4f182e97ca90",
+     "name": "Composite teaching 17 · 19"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:19+00:00",
+     "id": "6da92d17c124476698bb336cd72996a5",
+     "name": "Composite teaching 17 · 20"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:20+00:00",
+     "id": "62bb73a652a141c39e0284533ca2a6a3",
+     "name": "Composite teaching 17 · 21"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:21+00:00",
+     "id": "59905c7a89e2417790fab487698aabe5",
+     "name": "Composite teaching 17 · 22"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:22+00:00",
+     "id": "013779e9fcf249c4a0eebef9bbd21a01",
+     "name": "Composite teaching 17 · 23"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:23+00:00",
+     "id": "f2551228370546ea9b8e936947944062",
+     "name": "Composite teaching 17 · 24"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:24+00:00",
+     "id": "9042292b919b4fcaa719ee8f4c2c04a6",
+     "name": "Composite teaching 17 · 25"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:25+00:00",
+     "id": "a130128ae12f47c588a51318eb38ffdf",
+     "name": "Composite teaching 17 · 26"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:26+00:00",
+     "id": "fd8272ed0f134d01928e566139d809da",
+     "name": "Composite teaching 17 · 27"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:27+00:00",
+     "id": "23fe8ce3261c4d578156ee1e1371d539",
+     "name": "Composite teaching 17 · 28"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:28+00:00",
+     "id": "d88c6ed4982e44f4880904a367213930",
+     "name": "Composite teaching 17 · 29"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:29+00:00",
+     "id": "00ee6d2471324e5fb7303108a826ce64",
+     "name": "Composite teaching 17 · 30"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:30+00:00",
+     "id": "bb62065017d54ab5a32c045a496d0a3a",
+     "name": "Composite teaching 17 · 31"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:31+00:00",
+     "id": "db44389ddf4c4925bdc03496e4f99e02",
+     "name": "Composite teaching 17 · 32"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:32+00:00",
+     "id": "270ffb1005614558a0753272951bb27e",
+     "name": "Composite teaching 17 · 33"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:33+00:00",
+     "id": "f1a1f8f947764adbbe0644e60459b843",
+     "name": "Composite teaching 17 · 34"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:34+00:00",
+     "id": "5715ac3149494e7389b7460b482216a9",
+     "name": "Composite teaching 17 · 35"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:35+00:00",
+     "id": "66ee9eabf3c94d94b3bdfdcfaa1e727d",
+     "name": "Composite teaching 17 · 36"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:36+00:00",
+     "id": "f00b6ca76f5647959e78ddbdf383a0ca",
+     "name": "Composite teaching 17 · 37"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:37+00:00",
+     "id": "4752de4f563c4d03abaaa7ae76ef0749",
+     "name": "Composite teaching 17 · 38"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:38+00:00",
+     "id": "c971a19d8d2646ac903975fd3e2b4177",
+     "name": "Composite teaching 17 · 39"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:39+00:00",
+     "id": "3ca8cd0eece1437587e693bc1837a410",
+     "name": "Composite teaching 17 · 40"
+    },
+    {
+     "capture_time": "2026-12-03T00:17:40+00:00",
+     "id": "57ce4a12af714856a885da57e6c9a87b",
+     "name": "Composite teaching 17 · 41"
+    }
+   ],
+   "card_wavenumbers_per_um": {
+    "label": 0.24,
+    "left_guide": 0.37,
+    "right_guide": 0.52
+   },
+   "default_layer": "selection",
+   "eligibility": {
+    "eligible": true
+   },
+   "guide_fraction_bands": {
+    "from_left_guide": [
+     0.779114,
+     0.819069
+    ],
+    "from_right_guide": [
+     0.796553,
+     0.806477
+    ]
+   },
+   "legend": "Return fraction comes only from same-original tap gray codes with the dark point removed. The signed label is re-signed at this return's own fraction; a card drafted at another fraction is not evidence for this receiver.",
+   "mixed_receiver_reading": {
+    "label_phase_deg": 0.0,
+    "left_guide_dn": 31.94368,
+    "native_x": 48,
+    "native_y": 43,
+    "right_guide_dn": 7.93445,
+    "signed_label_dn": 16.87955
+   },
+   "statistics": {
+    "fraction_half_code_band": [
+     0.789062,
+     0.803922
+    ],
+    "guide_fraction_bands_corroborate_taps": true,
+    "left_guide_dn": 31.9437,
+    "observed_fraction_left": 0.796875,
+    "observed_label_clears_14_dn_with_half_code": true,
+    "observed_signed_label_dn": 16.87955,
+    "right_guide_dn": 7.9345,
+    "scan_id": 17,
+    "swap_verdict": "in-place-only",
+    "weak_guide_dn": 7.9345,
+    "weak_guide_reaches_16_dn": false,
+    "worst_case_label_magnitude_at_this_fraction_dn": 14.1875
+   },
+   "tap_evidence": {
+    "codes": {
+     "dark_tap": 30,
+     "left_light_tap": 132,
+     "right_light_tap": 56
+    },
+    "fraction_band": [
+     0.789062,
+     0.803922
+    ],
+    "fraction_left": 0.796875
+   },
+   "title": "Re-read mixed receiver return and re-sign the swap",
+   "unit": "detector DN"
+  }
+ },
+ {
+  "id": "048464cc079e4275bdfccccae52fa668",
+  "operation": "receiver-return",
+  "report": {
+   "captures": [
+    {
+     "capture_time": "2026-12-03T00:13:00+00:00",
+     "id": "74689434bade4eb09632a47ff90f22e8",
+     "name": "Composite teaching 13 · 01"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:01+00:00",
+     "id": "8b8e924f977c49aeb7673c40a792f7c6",
+     "name": "Composite teaching 13 · 02"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:02+00:00",
+     "id": "e44c50077f634012b1809d8bc107d1bd",
+     "name": "Composite teaching 13 · 03"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:03+00:00",
+     "id": "64d3ac06f8264996b73ea7a971ce7035",
+     "name": "Composite teaching 13 · 04"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:04+00:00",
+     "id": "ddc4883de7b846cba64941a9102c615e",
+     "name": "Composite teaching 13 · 05"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:05+00:00",
+     "id": "87e484923d954bd6807ba1054abb8544",
+     "name": "Composite teaching 13 · 06"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:06+00:00",
+     "id": "2f4e27bf857049c3978e888d47be1587",
+     "name": "Composite teaching 13 · 07"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:07+00:00",
+     "id": "036cd4dd26874335bb4e48e39a600016",
+     "name": "Composite teaching 13 · 08"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:08+00:00",
+     "id": "15e78672551247188c5511166e401df0",
+     "name": "Composite teaching 13 · 09"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:09+00:00",
+     "id": "512b6816af394187b9c466325fb2c016",
+     "name": "Composite teaching 13 · 10"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:10+00:00",
+     "id": "fa7d86d58e7b4ccc9b56b4b118a2d9aa",
+     "name": "Composite teaching 13 · 11"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:11+00:00",
+     "id": "5655072015834b14a95a57a5f1cc61a6",
+     "name": "Composite teaching 13 · 12"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:12+00:00",
+     "id": "d401bbccfdd04551bbe45d34bf293c86",
+     "name": "Composite teaching 13 · 13"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:13+00:00",
+     "id": "2e4381ad409c4a41a6d5ef8c007c69c5",
+     "name": "Composite teaching 13 · 14"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:14+00:00",
+     "id": "cb485484a2464655a275391f0656324d",
+     "name": "Composite teaching 13 · 15"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:15+00:00",
+     "id": "b52c9b1f2b7e4c9494030a477e0492d0",
+     "name": "Composite teaching 13 · 16"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:16+00:00",
+     "id": "32f988ed72e9442c9e08c8227a01493c",
+     "name": "Composite teaching 13 · 17"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:17+00:00",
+     "id": "35983ae9fef441789cd6c85bf748fec4",
+     "name": "Composite teaching 13 · 18"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:18+00:00",
+     "id": "ee59c9a9e7874e5fb2ba8f8fd5da0cf5",
+     "name": "Composite teaching 13 · 19"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:19+00:00",
+     "id": "8babbd353d694c05ba4e980dcd522266",
+     "name": "Composite teaching 13 · 20"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:20+00:00",
+     "id": "6ab2f16d3f194a198d008bae6b5c391a",
+     "name": "Composite teaching 13 · 21"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:21+00:00",
+     "id": "0b13ce62a27e4effbc4187e4766b1a28",
+     "name": "Composite teaching 13 · 22"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:22+00:00",
+     "id": "bd1e3535492e4a02b377cc8089cdfa09",
+     "name": "Composite teaching 13 · 23"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:23+00:00",
+     "id": "979960d04c43404ebfd5700a948b213d",
+     "name": "Composite teaching 13 · 24"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:24+00:00",
+     "id": "5cb7fc0483b04177911bf8dbd1fcdf92",
+     "name": "Composite teaching 13 · 25"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:25+00:00",
+     "id": "6e766990122b4bb7ae10cd5137f3fb16",
+     "name": "Composite teaching 13 · 26"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:26+00:00",
+     "id": "ddb9f2a81e504c50a10dab6b398415d8",
+     "name": "Composite teaching 13 · 27"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:27+00:00",
+     "id": "5559fe92a62a47fd800804be692099f1",
+     "name": "Composite teaching 13 · 28"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:28+00:00",
+     "id": "9f5cfe1c93d14b54ba190300d02d9a23",
+     "name": "Composite teaching 13 · 29"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:29+00:00",
+     "id": "466bb7f995e5421a9d21de6c86936d7f",
+     "name": "Composite teaching 13 · 30"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:30+00:00",
+     "id": "ffbdcf27e41a4462bd61d91ac268868e",
+     "name": "Composite teaching 13 · 31"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:31+00:00",
+     "id": "5d6e08973a6a406182f1157c54c99053",
+     "name": "Composite teaching 13 · 32"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:32+00:00",
+     "id": "fa93e4a9e13a4fe9ba9b320650b5b003",
+     "name": "Composite teaching 13 · 33"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:33+00:00",
+     "id": "149586e36242446381db7b8e95115d2a",
+     "name": "Composite teaching 13 · 34"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:34+00:00",
+     "id": "94008bddbd12472aabea3fc7b9f63e41",
+     "name": "Composite teaching 13 · 35"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:35+00:00",
+     "id": "76f4dc5f779f45669c10bb99e31936b0",
+     "name": "Composite teaching 13 · 36"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:36+00:00",
+     "id": "0f28f7c3c51b496dbf16f44a49e11899",
+     "name": "Composite teaching 13 · 37"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:37+00:00",
+     "id": "3abab62fb4334adcb9ff5dceb5fc9dfd",
+     "name": "Composite teaching 13 · 38"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:38+00:00",
+     "id": "ce733d4febcf4290b4157d129a6848ab",
+     "name": "Composite teaching 13 · 39"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:39+00:00",
+     "id": "9870b29c950947df867e5169ba2efe49",
+     "name": "Composite teaching 13 · 40"
+    },
+    {
+     "capture_time": "2026-12-03T00:13:40+00:00",
+     "id": "635178762ab346a1a0cd143914653c89",
+     "name": "Composite teaching 13 · 41"
+    }
+   ],
+   "card_wavenumbers_per_um": {
+    "label": 0.24,
+    "left_guide": 0.37,
+    "right_guide": 0.52
+   },
+   "default_layer": "selection",
+   "eligibility": {
+    "eligible": true
+   },
+   "guide_fraction_bands": {
+    "from_left_guide": [
+     0.778014,
+     0.817912
+    ],
+    "from_right_guide": [
+     0.79636,
+     0.806293
+    ]
+   },
+   "legend": "Return fraction comes only from same-original tap gray codes with the dark point removed. The signed label is re-signed at this return's own fraction; a card drafted at another fraction is not evidence for this receiver.",
+   "mixed_receiver_reading": {
+    "label_phase_deg": 180.0,
+    "left_guide_dn": 31.89858,
+    "native_x": 48,
+    "native_y": 43,
+    "right_guide_dn": 7.94198,
+    "signed_label_dn": -16.57722
+   },
+   "statistics": {
+    "fraction_half_code_band": [
+     0.789062,
+     0.803922
+    ],
+    "guide_fraction_bands_corroborate_taps": true,
+    "left_guide_dn": 31.8986,
+    "observed_fraction_left": 0.796875,
+    "observed_label_clears_14_dn_with_half_code": true,
+    "observed_signed_label_dn": -16.57722,
+    "right_guide_dn": 7.942,
+    "scan_id": 13,
+    "swap_verdict": "swapped-only",
+    "weak_guide_dn": 7.942,
+    "weak_guide_reaches_16_dn": false,
+    "worst_case_label_magnitude_at_this_fraction_dn": 14.1875
+   },
+   "tap_evidence": {
+    "codes": {
+     "dark_tap": 30,
+     "left_light_tap": 132,
+     "right_light_tap": 56
+    },
+    "fraction_band": [
+     0.789062,
+     0.803922
+    ],
+    "fraction_left": 0.796875
+   },
+   "title": "Re-read mixed receiver return and re-sign the swap",
+   "unit": "detector DN"
+  }
+ },
+ {
+  "id": "72b628c8f68545b7aacd8fcdf09421ea",
+  "operation": "receiver-return",
+  "report": {
+   "captures": [
+    {
+     "capture_time": "2026-12-03T00:14:00+00:00",
+     "id": "40c31c40426f475faee72e2ab76728d4",
+     "name": "Composite teaching 14 · 01"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:01+00:00",
+     "id": "6dd76fb722d247c98d1c09019a798886",
+     "name": "Composite teaching 14 · 02"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:02+00:00",
+     "id": "8a79ec22e9c44a05b9732a0a2f22b267",
+     "name": "Composite teaching 14 · 03"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:03+00:00",
+     "id": "e5a6da658e57421da1f194cd0e4145cd",
+     "name": "Composite teaching 14 · 04"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:04+00:00",
+     "id": "2016d3bb6b044b27b65449c1075debc3",
+     "name": "Composite teaching 14 · 05"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:05+00:00",
+     "id": "5d7de2d4d946443eb63d68c6c379442f",
+     "name": "Composite teaching 14 · 06"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:06+00:00",
+     "id": "194fa0717a354bab8fea5bd5275ec869",
+     "name": "Composite teaching 14 · 07"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:07+00:00",
+     "id": "48489684e2a4475582306c224eb82702",
+     "name": "Composite teaching 14 · 08"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:08+00:00",
+     "id": "6466b705e6054a0ab25e80896196e74b",
+     "name": "Composite teaching 14 · 09"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:09+00:00",
+     "id": "f8e63c1496a648ca94efa3169a424e72",
+     "name": "Composite teaching 14 · 10"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:10+00:00",
+     "id": "b1a8c0cc2a4b479f96a07a06ecfa686b",
+     "name": "Composite teaching 14 · 11"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:11+00:00",
+     "id": "74f9409f88e4492d97ad437aa105da61",
+     "name": "Composite teaching 14 · 12"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:12+00:00",
+     "id": "b63b24e7a4c94a79b3ea27deea0a1bd7",
+     "name": "Composite teaching 14 · 13"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:13+00:00",
+     "id": "fee7dedd0b43409f989112226d5c5286",
+     "name": "Composite teaching 14 · 14"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:14+00:00",
+     "id": "a5cba0c39dd7475880b23c1a5b467b59",
+     "name": "Composite teaching 14 · 15"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:15+00:00",
+     "id": "b3f1d835d1794742b44deeb83fa22fd6",
+     "name": "Composite teaching 14 · 16"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:16+00:00",
+     "id": "f8ec255a77b24aaa850c148db873c1fb",
+     "name": "Composite teaching 14 · 17"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:17+00:00",
+     "id": "443595c6ade84705a39c33fee21a48c9",
+     "name": "Composite teaching 14 · 18"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:18+00:00",
+     "id": "82c79d45a09d4399afc9cb4375b7457c",
+     "name": "Composite teaching 14 · 19"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:19+00:00",
+     "id": "990aa885ad1947f5bbdc6442352468d2",
+     "name": "Composite teaching 14 · 20"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:20+00:00",
+     "id": "46ae48f2a0674c74b38b6f2709c27677",
+     "name": "Composite teaching 14 · 21"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:21+00:00",
+     "id": "9589c576812548448f5a59d18a53a947",
+     "name": "Composite teaching 14 · 22"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:22+00:00",
+     "id": "67bf4110bd304073afadf63ff9cd3d34",
+     "name": "Composite teaching 14 · 23"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:23+00:00",
+     "id": "b019a2e375f14bc39d6b94fad6cc6c9f",
+     "name": "Composite teaching 14 · 24"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:24+00:00",
+     "id": "528d719e31014e8d98bf0451d7ede97a",
+     "name": "Composite teaching 14 · 25"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:25+00:00",
+     "id": "60e774800dbf4506a92b80f7c0655759",
+     "name": "Composite teaching 14 · 26"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:26+00:00",
+     "id": "4cef3f4abb4142b9912afe9cbcb591d8",
+     "name": "Composite teaching 14 · 27"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:27+00:00",
+     "id": "c408a075f0cf41ba876d427b5974ab00",
+     "name": "Composite teaching 14 · 28"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:28+00:00",
+     "id": "7d8e168d2c084a13bce61151589a7e52",
+     "name": "Composite teaching 14 · 29"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:29+00:00",
+     "id": "92bef17e45c449ddb9f885d9f94979bc",
+     "name": "Composite teaching 14 · 30"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:30+00:00",
+     "id": "0766a64a1a4f4a9290ac8dad3238b12d",
+     "name": "Composite teaching 14 · 31"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:31+00:00",
+     "id": "3922c49411d64291bce97217250992e2",
+     "name": "Composite teaching 14 · 32"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:32+00:00",
+     "id": "8ae1c1d13b8e451799d281bbb0d2f191",
+     "name": "Composite teaching 14 · 33"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:33+00:00",
+     "id": "4bb1123ede96438990ba326aa032fe9f",
+     "name": "Composite teaching 14 · 34"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:34+00:00",
+     "id": "fce6bbc349c44b33aba4cea0bc406681",
+     "name": "Composite teaching 14 · 35"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:35+00:00",
+     "id": "5e27242df02c4a9daebcd7a623c1fdf2",
+     "name": "Composite teaching 14 · 36"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:36+00:00",
+     "id": "8ab627d7c9794c2eb3fc2ea2ba2c4285",
+     "name": "Composite teaching 14 · 37"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:37+00:00",
+     "id": "94836976dfff40e5996ed2e51ad85212",
+     "name": "Composite teaching 14 · 38"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:38+00:00",
+     "id": "d982284160e945bfb915356c45ea250f",
+     "name": "Composite teaching 14 · 39"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:39+00:00",
+     "id": "202ed54f655040929f561a964a5c534a",
+     "name": "Composite teaching 14 · 40"
+    },
+    {
+     "capture_time": "2026-12-03T00:14:40+00:00",
+     "id": "38d24ead97804cd1b76a1f1fc230ac45",
+     "name": "Composite teaching 14 · 41"
+    }
+   ],
+   "card_wavenumbers_per_um": {
+    "label": 0.24,
+    "left_guide": 0.37,
+    "right_guide": 0.52
+   },
+   "default_layer": "selection",
+   "eligibility": {
+    "eligible": true
+   },
+   "guide_fraction_bands": {
+    "from_left_guide": [
+     0.186657,
+     0.196229
+    ],
+    "from_right_guide": [
+     0.18029,
+     0.220276
+    ]
+   },
+   "legend": "Return fraction comes only from same-original tap gray codes with the dark point removed. The signed label is re-signed at this return's own fraction; a card drafted at another fraction is not evidence for this receiver.",
+   "mixed_receiver_reading": {
+    "label_phase_deg": -0.0,
+    "left_guide_dn": 7.65294,
+    "native_x": 48,
+    "native_y": 43,
+    "right_guide_dn": 31.96868,
+    "signed_label_dn": 16.88561
+   },
+   "statistics": {
+    "fraction_half_code_band": [
+     0.195312,
+     0.207843
+    ],
+    "guide_fraction_bands_corroborate_taps": true,
+    "left_guide_dn": 7.6529,
+    "observed_fraction_left": 0.203125,
+    "observed_label_clears_14_dn_with_half_code": true,
+    "observed_signed_label_dn": 16.88561,
+    "right_guide_dn": 31.9687,
+    "scan_id": 14,
+    "swap_verdict": "swapped-only",
+    "weak_guide_dn": 7.6529,
+    "weak_guide_reaches_16_dn": false,
+    "worst_case_label_magnitude_at_this_fraction_dn": 14.3608
+   },
+   "tap_evidence": {
+    "codes": {
+     "dark_tap": 30,
+     "left_light_tap": 56,
+     "right_light_tap": 132
+    },
+    "fraction_band": [
+     0.195312,
+     0.207843
+    ],
+    "fraction_left": 0.203125
+   },
+   "title": "Re-read mixed receiver return and re-sign the swap",
+   "unit": "detector DN"
+  }
+ },
+ {
+  "id": "78e8166ace2c4b84b136ed7e0a25d8a1",
+  "operation": "receiver-card",
+  "report": {
+   "captures": [
+    {
+     "capture_time": "2026-12-03T00:12:00+00:00",
+     "id": "ebf15f551cfb4526a8a206b5bc7a59b2",
+     "name": "Composite teaching 12 · 01"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:01+00:00",
+     "id": "8131f61f4c3444bc948045b9344062d0",
+     "name": "Composite teaching 12 · 02"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:02+00:00",
+     "id": "c5028897b6c84aa8a06d5639509212af",
+     "name": "Composite teaching 12 · 03"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:03+00:00",
+     "id": "96f7f406916347b6b3e818e1eab222ec",
+     "name": "Composite teaching 12 · 04"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:04+00:00",
+     "id": "de5076753fca4907ada4eaf876311023",
+     "name": "Composite teaching 12 · 05"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:05+00:00",
+     "id": "f10c48a5728b4bc28a02f9772922a9dc",
+     "name": "Composite teaching 12 · 06"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:06+00:00",
+     "id": "7ea0ec8a26534171bb3884e6cb13d2b5",
+     "name": "Composite teaching 12 · 07"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:07+00:00",
+     "id": "30cf98c902e54a2d941299fc491ca26c",
+     "name": "Composite teaching 12 · 08"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:08+00:00",
+     "id": "c904d2b4eb3a4e3c94620a4aea0cf275",
+     "name": "Composite teaching 12 · 09"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:09+00:00",
+     "id": "3e4d0e00530e481cb606615a757a9651",
+     "name": "Composite teaching 12 · 10"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:10+00:00",
+     "id": "4a512e0a38084f84bd411e548eb6c608",
+     "name": "Composite teaching 12 · 11"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:11+00:00",
+     "id": "1bc72774739e4a80853dba624a99f66c",
+     "name": "Composite teaching 12 · 12"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:12+00:00",
+     "id": "4fb84f9ca24a44cc8fc529b5a60b66e8",
+     "name": "Composite teaching 12 · 13"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:13+00:00",
+     "id": "d9e8c8beaea345a59d873009d65298e5",
+     "name": "Composite teaching 12 · 14"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:14+00:00",
+     "id": "5673b9584c844a89937edf9ea9236e37",
+     "name": "Composite teaching 12 · 15"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:15+00:00",
+     "id": "f6707bebf57d4128b7e8b84de3901147",
+     "name": "Composite teaching 12 · 16"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:16+00:00",
+     "id": "76d65ddf3f9646cc852b06b5290c41a7",
+     "name": "Composite teaching 12 · 17"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:17+00:00",
+     "id": "c9e02bc536b443388fa09a11374c6515",
+     "name": "Composite teaching 12 · 18"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:18+00:00",
+     "id": "844b1d4de966440ca28beb54fbec7246",
+     "name": "Composite teaching 12 · 19"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:19+00:00",
+     "id": "2c3b5d565f294ac284ecd36cf2e4db21",
+     "name": "Composite teaching 12 · 20"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:20+00:00",
+     "id": "e13fa40d50fe43f8b0677a86665b0944",
+     "name": "Composite teaching 12 · 21"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:21+00:00",
+     "id": "3b965b49450a48879222d0cf933f5cfc",
+     "name": "Composite teaching 12 · 22"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:22+00:00",
+     "id": "04e6ca282c104ae1801361c2ce53a6c8",
+     "name": "Composite teaching 12 · 23"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:23+00:00",
+     "id": "02c4f772916a4b58a5ff1ee22d9e1e84",
+     "name": "Composite teaching 12 · 24"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:24+00:00",
+     "id": "3324e1bc2d974c7a8cf40805af5c9757",
+     "name": "Composite teaching 12 · 25"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:25+00:00",
+     "id": "f9914b3f9a5641e1b50d8a1fa26dc1e5",
+     "name": "Composite teaching 12 · 26"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:26+00:00",
+     "id": "3b429346bc5b40d3bae752b263f14b44",
+     "name": "Composite teaching 12 · 27"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:27+00:00",
+     "id": "bf07e2cca0dd4e0086cd643e2e5f1ef4",
+     "name": "Composite teaching 12 · 28"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:28+00:00",
+     "id": "e83226767f5243a78c902dcff84f5456",
+     "name": "Composite teaching 12 · 29"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:29+00:00",
+     "id": "375bc56230364d469f742e4470844439",
+     "name": "Composite teaching 12 · 30"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:30+00:00",
+     "id": "9b1eb063878e4a728c263586f9593d2b",
+     "name": "Composite teaching 12 · 31"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:31+00:00",
+     "id": "2ae8ccd60ca143a6838db45ca243dccd",
+     "name": "Composite teaching 12 · 32"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:32+00:00",
+     "id": "6853bcdf474749058f6a741879fc5f49",
+     "name": "Composite teaching 12 · 33"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:33+00:00",
+     "id": "ede84f02d96b40409d957225495308e8",
+     "name": "Composite teaching 12 · 34"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:34+00:00",
+     "id": "77565b6ff37a4dd1990af35ed6a2bf26",
+     "name": "Composite teaching 12 · 35"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:35+00:00",
+     "id": "145f9106c8594c27a92b77a430f4b154",
+     "name": "Composite teaching 12 · 36"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:36+00:00",
+     "id": "25846cfdc9e84b6ebccc58fc10b2c62e",
+     "name": "Composite teaching 12 · 37"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:37+00:00",
+     "id": "6c807ca5e6c04eaea1bb46c8a9947ef2",
+     "name": "Composite teaching 12 · 38"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:38+00:00",
+     "id": "dc82ed32b5784bec8aa01fe3570e06ad",
+     "name": "Composite teaching 12 · 39"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:39+00:00",
+     "id": "83578dad203b4da381eaf629cb9231e0",
+     "name": "Composite teaching 12 · 40"
+    },
+    {
+     "capture_time": "2026-12-03T00:12:40+00:00",
+     "id": "73b2c50bb596490593fb6a93d4938aad",
+     "name": "Composite teaching 12 · 41"
+    }
+   ],
+   "card_wavenumbers_per_um": {
+    "label": 0.2405599,
+    "left_guide": 0.3697917,
+    "right_guide": 0.5201823
+   },
+   "default_layer": "selection",
+   "eligibility": {
+    "eligible": true
+   },
+   "guarantee_tradeoff": {
+    "adopted_keeps": "swap-label-14-dn",
+    "adopted_setting": {
+     "fraction_left": 0.785714,
+     "swap_label_shortfall_vs_14_dn": 0.0,
+     "weak_guide_shortfall_vs_16_dn": 7.6429,
+     "weak_guide_worst_case_dn": 8.3571,
+     "worst_case_swap_label_dn": 14.0
+    },
+    "best_guide_priority_alternative": {
+     "fraction_left": 0.589744,
+     "swap_label_shortfall_vs_14_dn": 10.9744,
+     "weak_guide_shortfall_vs_16_dn": 0.0,
+     "weak_guide_worst_case_dn": 16.0,
+     "worst_case_swap_label_dn": 3.0256
+    },
+    "guarantees_share_any_fraction": false,
+    "surrendered": "the 16 DN weak-guide guarantee",
+    "surrendered_cost": "Weak guide is guaranteed only to 8.3571 DN, 7.6429 DN short of the 16 DN request; the strong guide stays at 30.6429 DN or more."
+   },
+   "guide_envelopes_at_adopted_fraction": {
+    "left_arm_dn": [
+     30.6429,
+     32.2143
+    ],
+    "right_arm_dn": [
+     8.3571,
+     8.7857
+    ]
+   },
+   "label_envelopes_at_adopted_fraction": {
+    "in_place_dn": [
+     14.0,
+     18.0
+    ],
+    "swapped_dn": [
+     -18.0,
+     -14.0
+    ]
+   },
+   "legend": "Card issued from separate original arms with real signed OPD and a common physical zero. The adopted fraction keeps the guaranteed signed-label swap separation; the weak guide is registered with its actual margin because the two guarantees have no common fraction.",
+   "mixed_receiver_reading": {
+    "left_guide_dn": 31.94432,
+    "native_x": 48,
+    "native_y": 43,
+    "right_guide_dn": 7.93534,
+    "signed_label_dn": 16.88823
+   },
+   "separate_arm_evidence": [
+    {
+     "label_phase_deg": 0.0,
+     "native_x": 30,
+     "native_y": 43,
+     "own_guide_dn": 40.09238,
+     "signed_label_dn": 27.95001,
+     "source": "left_source"
+    },
+    {
+     "label_phase_deg": -180.0,
+     "native_x": 68,
+     "native_y": 43,
+     "own_guide_dn": 39.99024,
+     "signed_label_dn": -27.91558,
+     "source": "right_source"
+    }
+   ],
+   "statistics": {
+    "adopted_fraction_left": 0.785714,
+    "both_guides_16_dn_guaranteed": false,
+    "fraction_allowed_interval": [
+     0.15,
+     0.85
+    ],
+    "guide_guarantee_window": [
+     0.410256,
+     0.589744
+    ],
+    "scan_id": 12,
+    "setup_tap_fraction_left": 0.796875,
+    "swap_guarantee_windows": [
+     [
+      0.15,
+      0.214286
+     ],
+     [
+      0.785714,
+      0.85
+     ]
+    ],
+    "swap_label_14_dn_guaranteed": true,
+    "swap_label_margin_vs_14_dn": -0.0,
+    "weak_guide_margin_vs_16_dn": -7.6429,
+    "weak_guide_worst_case_dn": 8.3571,
+    "worst_case_swap_label_dn": 14.0
+   },
+   "tap_evidence": {
+    "codes": {
+     "dark_tap": 30,
+     "left_light_tap": 132,
+     "right_light_tap": 56
+    },
+    "fraction_band": [
+     0.789062,
+     0.803922
+    ],
+    "fraction_left": 0.796875
+   },
+   "title": "Issue mixed receiver redo card with swap and guide margins",
+   "unit": "detector DN"
+  }
+ },
+ {
+  "id": "cdbfbb8f15f4498d869893ee3b27484a",
+  "operation": "receiver-return",
+  "report": {
+   "captures": [
+    {
+     "capture_time": "2026-12-03T00:15:00+00:00",
+     "id": "d31d7e432e844887835108c46e03387e",
+     "name": "Composite teaching 15 · 01"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:01+00:00",
+     "id": "745568b776574ee1869e9571e74c62ab",
+     "name": "Composite teaching 15 · 02"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:02+00:00",
+     "id": "38758b7ec9f842fa919fe8e6d6b843e1",
+     "name": "Composite teaching 15 · 03"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:03+00:00",
+     "id": "15f179865a7e4565865d2816316a6608",
+     "name": "Composite teaching 15 · 04"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:04+00:00",
+     "id": "1a9e5c2b66804601a7bb32f2d5d80eab",
+     "name": "Composite teaching 15 · 05"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:05+00:00",
+     "id": "ecb743138caf4ca3aedecc50eb122a2f",
+     "name": "Composite teaching 15 · 06"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:06+00:00",
+     "id": "46200fde984541679e5e96205f453825",
+     "name": "Composite teaching 15 · 07"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:07+00:00",
+     "id": "5cb55d4c85584c92ac215726d4fe11f4",
+     "name": "Composite teaching 15 · 08"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:08+00:00",
+     "id": "cde6a28f0ead49819532f44595358dd0",
+     "name": "Composite teaching 15 · 09"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:09+00:00",
+     "id": "164557b41af1406ba16d7e584c00ad8c",
+     "name": "Composite teaching 15 · 10"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:10+00:00",
+     "id": "996a4db5f56145bdbd72d4d1be3a6929",
+     "name": "Composite teaching 15 · 11"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:11+00:00",
+     "id": "8721f66b299d4e829072ca4f4f2a4b1b",
+     "name": "Composite teaching 15 · 12"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:12+00:00",
+     "id": "7c3fb125091d476a81f71670bcae157a",
+     "name": "Composite teaching 15 · 13"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:13+00:00",
+     "id": "920bbe3ef1bf4f39a0ccf98d7167a1b9",
+     "name": "Composite teaching 15 · 14"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:14+00:00",
+     "id": "7bb2bd18f2b7484496bbea9337c9063b",
+     "name": "Composite teaching 15 · 15"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:15+00:00",
+     "id": "6b0dd738b8fa486199732d25c4bf38a4",
+     "name": "Composite teaching 15 · 16"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:16+00:00",
+     "id": "635e1687354a4f39ae052ff7cf7f59b2",
+     "name": "Composite teaching 15 · 17"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:17+00:00",
+     "id": "741d4e7e193641129d061ec0f3fd0b41",
+     "name": "Composite teaching 15 · 18"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:18+00:00",
+     "id": "8b5b97df3b1b41818e0cba2cde239370",
+     "name": "Composite teaching 15 · 19"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:19+00:00",
+     "id": "1a82642d52c84ea59009e92c7020bff5",
+     "name": "Composite teaching 15 · 20"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:20+00:00",
+     "id": "23a669cfc658454c98047424870a1589",
+     "name": "Composite teaching 15 · 21"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:21+00:00",
+     "id": "c48230eeb03e4036ace65d71a530e6da",
+     "name": "Composite teaching 15 · 22"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:22+00:00",
+     "id": "a2d81bf1cca94786a236d67c721bfb69",
+     "name": "Composite teaching 15 · 23"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:23+00:00",
+     "id": "21182b4acb804ecf9c52ad895369226e",
+     "name": "Composite teaching 15 · 24"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:24+00:00",
+     "id": "9c9092934e604893a7cd741f57bf9d6d",
+     "name": "Composite teaching 15 · 25"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:25+00:00",
+     "id": "782d3a0cf9b54d5ca2d338f1be5f1f2e",
+     "name": "Composite teaching 15 · 26"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:26+00:00",
+     "id": "9d8a8b711b6b4a80b97786a286fc9b0a",
+     "name": "Composite teaching 15 · 27"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:27+00:00",
+     "id": "ed541c88108f4db58df4be4220722640",
+     "name": "Composite teaching 15 · 28"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:28+00:00",
+     "id": "de1d7f47cfec4d8c8f19bd92957588da",
+     "name": "Composite teaching 15 · 29"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:29+00:00",
+     "id": "db3cb6c692244ac79bbb5e08cd04bd91",
+     "name": "Composite teaching 15 · 30"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:30+00:00",
+     "id": "2ba270ac89f3468a98dea5722540c266",
+     "name": "Composite teaching 15 · 31"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:31+00:00",
+     "id": "0c779a89e5d44e1b863b46d917b4a575",
+     "name": "Composite teaching 15 · 32"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:32+00:00",
+     "id": "22bbd611aee148c28ac07f563efaf27f",
+     "name": "Composite teaching 15 · 33"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:33+00:00",
+     "id": "1ad308a44d3c4ffbaed2226ddf146697",
+     "name": "Composite teaching 15 · 34"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:34+00:00",
+     "id": "5410753179de40d991e81dc011f0959f",
+     "name": "Composite teaching 15 · 35"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:35+00:00",
+     "id": "d33e3de06c4d4c318a774c8333eb441e",
+     "name": "Composite teaching 15 · 36"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:36+00:00",
+     "id": "d16a9eaa8b0b4bc49f4e7b45d69868bc",
+     "name": "Composite teaching 15 · 37"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:37+00:00",
+     "id": "012b26ff62d7421f950f5c1d10dee2fe",
+     "name": "Composite teaching 15 · 38"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:38+00:00",
+     "id": "0e678995681a4f00876e34d350df273a",
+     "name": "Composite teaching 15 · 39"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:39+00:00",
+     "id": "e72cf20a53934143b05f773b393c3e04",
+     "name": "Composite teaching 15 · 40"
+    },
+    {
+     "capture_time": "2026-12-03T00:15:40+00:00",
+     "id": "27ccb6ff17574471b2e0702269de7dc2",
+     "name": "Composite teaching 15 · 41"
+    }
+   ],
+   "card_wavenumbers_per_um": {
+    "label": 0.24,
+    "left_guide": 0.37,
+    "right_guide": 0.52
+   },
+   "decision": {
+    "reason": "The saved optical evidence does not meet this operation’s measurement requirements.",
+    "usable": false
+   },
+   "default_layer": "selection",
+   "eligibility": {
+    "eligible": false
+   },
+   "guide_fraction_bands": {
+    "from_left_guide": [
+     0.486874,
+     0.511842
+    ],
+    "from_right_guide": [
+     0.489589,
+     0.514487
+    ]
+   },
+   "legend": "Return fraction comes only from same-original tap gray codes with the dark point removed. The signed label is re-signed at this return's own fraction; a card drafted at another fraction is not evidence for this receiver.",
+   "mixed_receiver_reading": {
+    "label_phase_deg": 180.0,
+    "left_guide_dn": 19.96182,
+    "native_x": 48,
+    "native_y": 43,
+    "right_guide_dn": 19.90604,
+    "signed_label_dn": -0.02524
+   },
+   "statistics": {
+    "fraction_half_code_band": [
+     0.492188,
+     0.505882
+    ],
+    "guide_fraction_bands_corroborate_taps": true,
+    "left_guide_dn": 19.9618,
+    "observed_fraction_left": 0.5,
+    "observed_label_clears_14_dn_with_half_code": false,
+    "observed_signed_label_dn": -0.02524,
+    "right_guide_dn": 19.906,
+    "scan_id": 15,
+    "swap_verdict": "both-placements-possible",
+    "weak_guide_dn": 19.906,
+    "weak_guide_reaches_16_dn": true,
+    "worst_case_label_magnitude_at_this_fraction_dn": 1.5625
+   },
+   "tap_evidence": {
+    "codes": {
+     "dark_tap": 30,
+     "left_light_tap": 94,
+     "right_light_tap": 94
+    },
+    "fraction_band": [
+     0.492188,
+     0.505882
+    ],
+    "fraction_left": 0.5
+   },
+   "title": "Re-read mixed receiver return and re-sign the swap",
+   "unit": "detector DN"
+  }
+ }
+]

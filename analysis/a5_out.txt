@@ -1,0 +1,139 @@
+imported: {'R12': 41, 'R13': 41, 'R14': 41, 'R15': 41, 'R17': 41, 'R19': 41}
+
+== receiver-card saved == 350aaca632074553acd248a76124d2bc
+{
+ "adopted_fraction_left": 0.785714,
+ "both_guides_16_dn_guaranteed": false,
+ "fraction_allowed_interval": [
+  0.15,
+  0.85
+ ],
+ "guide_guarantee_window": [
+  0.410256,
+  0.589744
+ ],
+ "scan_id": 12,
+ "setup_tap_fraction_left": 0.796875,
+ "swap_guarantee_windows": [
+  [
+   0.15,
+   0.214286
+  ],
+  [
+   0.785714,
+   0.85
+  ]
+ ],
+ "swap_label_14_dn_guaranteed": true,
+ "swap_label_margin_vs_14_dn": -0.0,
+ "weak_guide_margin_vs_16_dn": -7.6429,
+ "weak_guide_worst_case_dn": 8.3571,
+ "worst_case_swap_label_dn": 14.0
+}
+envelopes: {"in_place_dn": [14.0, 18.0], "swapped_dn": [-18.0, -14.0]}
+guide envelopes: {"left_arm_dn": [30.6429, 32.2143], "right_arm_dn": [8.3571, 8.7857]}
+arm evidence: [{"label_phase_deg": 0.0, "native_x": 30, "native_y": 43, "own_guide_dn": 40.09238, "signed_label_dn": 27.95001, "source": "left_source"}, {"label_phase_deg": -180.0, "native_x": 68, "native_y": 43, "own_guide_dn": 39.99024, "signed_label_dn": -27.91558, "source": "right_source"}]
+mixed reading: {"left_guide_dn": 31.94432, "native_x": 48, "native_y": 43, "right_guide_dn": 7.93534, "signed_label_dn": 16.88823}
+tap: {"codes": {"dark_tap": 30, "left_light_tap": 132, "right_light_tap": 56}, "fraction_band": [0.789062, 0.803922], "fraction_left": 0.796875}
+
+reproduce card match: True
+
+== R13 return == id=bdf0ff1534854f70b0276ed17857d316
+{
+ "fraction_half_code_band": [
+  0.789062,
+  0.803922
+ ],
+ "guide_fraction_bands_corroborate_taps": true,
+ "left_guide_dn": 31.8986,
+ "observed_fraction_left": 0.796875,
+ "observed_label_clears_14_dn_with_half_code": true,
+ "observed_signed_label_dn": -16.57722,
+ "right_guide_dn": 7.942,
+ "scan_id": 13,
+ "swap_verdict": "swapped-only",
+ "weak_guide_dn": 7.942,
+ "weak_guide_reaches_16_dn": false,
+ "worst_case_label_magnitude_at_this_fraction_dn": 14.1875
+}
+
+== R14 return == id=bec90b9a5fe846ca9d1115b9cca6209d
+{
+ "fraction_half_code_band": [
+  0.195312,
+  0.207843
+ ],
+ "guide_fraction_bands_corroborate_taps": true,
+ "left_guide_dn": 7.6529,
+ "observed_fraction_left": 0.203125,
+ "observed_label_clears_14_dn_with_half_code": true,
+ "observed_signed_label_dn": 16.88561,
+ "right_guide_dn": 31.9687,
+ "scan_id": 14,
+ "swap_verdict": "swapped-only",
+ "weak_guide_dn": 7.6529,
+ "weak_guide_reaches_16_dn": false,
+ "worst_case_label_magnitude_at_this_fraction_dn": 14.3608
+}
+
+== R15 return == id=c599112701e4486d857b9966f10ff750
+{
+ "fraction_half_code_band": [
+  0.492188,
+  0.505882
+ ],
+ "guide_fraction_bands_corroborate_taps": true,
+ "left_guide_dn": 19.9618,
+ "observed_fraction_left": 0.5,
+ "observed_label_clears_14_dn_with_half_code": false,
+ "observed_signed_label_dn": -0.02524,
+ "right_guide_dn": 19.906,
+ "scan_id": 15,
+ "swap_verdict": "both-placements-possible",
+ "weak_guide_dn": 19.906,
+ "weak_guide_reaches_16_dn": true,
+ "worst_case_label_magnitude_at_this_fraction_dn": 1.5625
+}
+
+== R17 return == id=a0f5e330e2034d5f8427343669278e3a
+{
+ "fraction_half_code_band": [
+  0.789062,
+  0.803922
+ ],
+ "guide_fraction_bands_corroborate_taps": true,
+ "left_guide_dn": 31.9437,
+ "observed_fraction_left": 0.796875,
+ "observed_label_clears_14_dn_with_half_code": true,
+ "observed_signed_label_dn": 16.87955,
+ "right_guide_dn": 7.9345,
+ "scan_id": 17,
+ "swap_verdict": "in-place-only",
+ "weak_guide_dn": 7.9345,
+ "weak_guide_reaches_16_dn": false,
+ "worst_case_label_magnitude_at_this_fraction_dn": 14.1875
+}
+
+== R19 return == id=2db375fe8898435ba5d347edb111c597
+{
+ "fraction_half_code_band": [
+  0.835938,
+  0.85098
+ ],
+ "guide_fraction_bands_corroborate_taps": true,
+ "left_guide_dn": 33.5819,
+ "observed_fraction_left": 0.84375,
+ "observed_label_clears_14_dn_with_half_code": true,
+ "observed_signed_label_dn": 19.20824,
+ "right_guide_dn": 6.3268,
+ "scan_id": 19,
+ "swap_verdict": "in-place-only",
+ "weak_guide_dn": 6.3268,
+ "weak_guide_reaches_16_dn": false,
+ "worst_case_label_magnitude_at_this_fraction_dn": 16.8125
+}
+
+0.5 card eligibility: {'eligible': False} | decision: {'usable': False, 'reason': 'The saved optical evidence does not meet this operation’s measurement requirements.'}
+r=0.9 rejected: 400 Adopted left receiver fraction must be within 0.15 to 0.85.
+
+saved /workspace/analysis/app_run.json

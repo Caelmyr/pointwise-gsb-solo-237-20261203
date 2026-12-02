@@ -1,0 +1,119 @@
+{
+ "card_id": "e72150bea6854c9ea4ef36c440c3a74b",
+ "card_stats": {
+  "adopted_fraction_left": 0.785714,
+  "both_guides_16_dn_guaranteed": false,
+  "fraction_allowed_interval": [
+   0.15,
+   0.85
+  ],
+  "guide_guarantee_window": [
+   0.410256,
+   0.589744
+  ],
+  "scan_id": 12,
+  "setup_tap_fraction_left": 0.796875,
+  "swap_guarantee_windows": [
+   [
+    0.15,
+    0.214286
+   ],
+   [
+    0.785714,
+    0.85
+   ]
+  ],
+  "swap_label_14_dn_guaranteed": true,
+  "swap_label_margin_vs_14_dn": -0.0,
+  "weak_guide_margin_vs_16_dn": -7.6429,
+  "weak_guide_worst_case_dn": 8.3571,
+  "worst_case_swap_label_dn": 14.0
+ },
+ "verdicts": {
+  "R13": {
+   "fraction_half_code_band": [
+    0.789062,
+    0.803922
+   ],
+   "guide_fraction_bands_corroborate_taps": true,
+   "left_guide_dn": 31.8986,
+   "observed_fraction_left": 0.796875,
+   "observed_label_clears_14_dn_with_half_code": true,
+   "observed_signed_label_dn": -16.57722,
+   "right_guide_dn": 7.942,
+   "scan_id": 13,
+   "swap_verdict": "swapped-only",
+   "weak_guide_dn": 7.942,
+   "weak_guide_reaches_16_dn": false,
+   "worst_case_label_magnitude_at_this_fraction_dn": 14.1875
+  },
+  "R14": {
+   "fraction_half_code_band": [
+    0.195312,
+    0.207843
+   ],
+   "guide_fraction_bands_corroborate_taps": true,
+   "left_guide_dn": 7.6529,
+   "observed_fraction_left": 0.203125,
+   "observed_label_clears_14_dn_with_half_code": true,
+   "observed_signed_label_dn": 16.88561,
+   "right_guide_dn": 31.9687,
+   "scan_id": 14,
+   "swap_verdict": "swapped-only",
+   "weak_guide_dn": 7.6529,
+   "weak_guide_reaches_16_dn": false,
+   "worst_case_label_magnitude_at_this_fraction_dn": 14.3608
+  },
+  "R15": {
+   "fraction_half_code_band": [
+    0.492188,
+    0.505882
+   ],
+   "guide_fraction_bands_corroborate_taps": true,
+   "left_guide_dn": 19.9618,
+   "observed_fraction_left": 0.5,
+   "observed_label_clears_14_dn_with_half_code": false,
+   "observed_signed_label_dn": -0.02524,
+   "right_guide_dn": 19.906,
+   "scan_id": 15,
+   "swap_verdict": "both-placements-possible",
+   "weak_guide_dn": 19.906,
+   "weak_guide_reaches_16_dn": true,
+   "worst_case_label_magnitude_at_this_fraction_dn": 1.5625
+  },
+  "R17": {
+   "fraction_half_code_band": [
+    0.789062,
+    0.803922
+   ],
+   "guide_fraction_bands_corroborate_taps": true,
+   "left_guide_dn": 31.9437,
+   "observed_fraction_left": 0.796875,
+   "observed_label_clears_14_dn_with_half_code": true,
+   "observed_signed_label_dn": 16.87955,
+   "right_guide_dn": 7.9345,
+   "scan_id": 17,
+   "swap_verdict": "in-place-only",
+   "weak_guide_dn": 7.9345,
+   "weak_guide_reaches_16_dn": false,
+   "worst_case_label_magnitude_at_this_fraction_dn": 14.1875
+  },
+  "R19": {
+   "fraction_half_code_band": [
+    0.835938,
+    0.85098
+   ],
+   "guide_fraction_bands_corroborate_taps": true,
+   "left_guide_dn": 33.5819,
+   "observed_fraction_left": 0.84375,
+   "observed_label_clears_14_dn_with_half_code": true,
+   "observed_signed_label_dn": 19.20824,
+   "right_guide_dn": 6.3268,
+   "scan_id": 19,
+   "swap_verdict": "in-place-only",
+   "weak_guide_dn": 6.3268,
+   "weak_guide_reaches_16_dn": false,
+   "worst_case_label_magnitude_at_this_fraction_dn": 16.8125
+  }
+ }
+}

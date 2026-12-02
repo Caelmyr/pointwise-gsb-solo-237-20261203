@@ -1,0 +1,193 @@
+{
+ "R12_linearity": {
+  "tap_codes": {
+   "left_light_tap": 132.0,
+   "right_light_tap": 56.0,
+   "dark_tap": 30.0
+  },
+  "r_from_taps": 0.796875,
+  "background_dn": -0.063,
+  "r_from_all_41_opd_samples": 0.800134,
+  "residual_dn": {
+   "max_abs": 0.6612,
+   "rms": 0.2977,
+   "within_half_code": false
+  },
+  "r_estimate_gap": 0.003259
+ },
+ "R12_guide_crosscheck": {
+  "arm_left_guide": 40.0924,
+  "arm_right_guide": 39.9902,
+  "mixed_left_guide": 31.9443,
+  "mixed_right_guide": 7.9353,
+  "r_from_left_guide": 0.796768,
+  "r_from_right_guide": 0.801568
+ },
+ "visits": {
+  "R12": {
+   "signed_label_dn": 16.8882,
+   "left_guide_dn": 31.9443,
+   "right_guide_dn": 7.9353,
+   "weak_guide_dn": 7.9353,
+   "tap_codes": {
+    "left_light_tap": 132.0,
+    "right_light_tap": 56.0,
+    "dark_tap": 30.0
+   },
+   "r_hat": 0.796875,
+   "r_half_code_band": [
+    0.789062,
+    0.803922
+   ],
+   "r_band_from_left_guide": [
+    0.77913,
+    0.819085
+   ],
+   "r_band_from_right_guide": [
+    0.79653,
+    0.806455
+   ],
+   "guide_bands_overlap_tap_band": true
+  },
+  "R13": {
+   "signed_label_dn": -16.5637,
+   "left_guide_dn": 31.8958,
+   "right_guide_dn": 7.9417,
+   "weak_guide_dn": 7.9417,
+   "tap_codes": {
+    "left_light_tap": 132.0,
+    "right_light_tap": 56.0,
+    "dark_tap": 30.0
+   },
+   "r_hat": 0.796875,
+   "r_half_code_band": [
+    0.789062,
+    0.803922
+   ],
+   "r_band_from_left_guide": [
+    0.777947,
+    0.817842
+   ],
+   "r_band_from_right_guide": [
+    0.796366,
+    0.8063
+   ],
+   "guide_bands_overlap_tap_band": true,
+   "swap_verdict": "swapped-only",
+   "worst_case_label_magnitude_at_this_r_dn": 14.1875,
+   "observed_label_clears_14_with_half_code": true
+  },
+  "R14": {
+   "signed_label_dn": 16.8836,
+   "left_guide_dn": 7.6554,
+   "right_guide_dn": 31.9678,
+   "weak_guide_dn": 7.6554,
+   "tap_codes": {
+    "left_light_tap": 56.0,
+    "right_light_tap": 132.0,
+    "dark_tap": 30.0
+   },
+   "r_hat": 0.203125,
+   "r_half_code_band": [
+    0.195312,
+    0.207843
+   ],
+   "r_band_from_left_guide": [
+    0.186717,
+    0.196293
+   ],
+   "r_band_from_right_guide": [
+    0.180314,
+    0.220299
+   ],
+   "guide_bands_overlap_tap_band": true,
+   "swap_verdict": "swapped-only",
+   "worst_case_label_magnitude_at_this_r_dn": 14.3608,
+   "observed_label_clears_14_with_half_code": true
+  },
+  "R15": {
+   "signed_label_dn": -0.0174,
+   "left_guide_dn": 19.9619,
+   "right_guide_dn": 19.9056,
+   "weak_guide_dn": 19.9056,
+   "tap_codes": {
+    "left_light_tap": 94.0,
+    "right_light_tap": 94.0,
+    "dark_tap": 30.0
+   },
+   "r_hat": 0.5,
+   "r_half_code_band": [
+    0.492188,
+    0.505882
+   ],
+   "r_band_from_left_guide": [
+    0.486876,
+    0.511844
+   ],
+   "r_band_from_right_guide": [
+    0.4896,
+    0.514497
+   ],
+   "guide_bands_overlap_tap_band": true,
+   "swap_verdict": "indeterminate-both-placements-possible",
+   "worst_case_label_magnitude_at_this_r_dn": 1.5625,
+   "observed_label_clears_14_with_half_code": false
+  },
+  "R17": {
+   "signed_label_dn": 16.8882,
+   "left_guide_dn": 31.9443,
+   "right_guide_dn": 7.9353,
+   "weak_guide_dn": 7.9353,
+   "tap_codes": {
+    "left_light_tap": 132.0,
+    "right_light_tap": 56.0,
+    "dark_tap": 30.0
+   },
+   "r_hat": 0.796875,
+   "r_half_code_band": [
+    0.789062,
+    0.803922
+   ],
+   "r_band_from_left_guide": [
+    0.77913,
+    0.819085
+   ],
+   "r_band_from_right_guide": [
+    0.79653,
+    0.806455
+   ],
+   "guide_bands_overlap_tap_band": true,
+   "swap_verdict": "in-place-only",
+   "worst_case_label_magnitude_at_this_r_dn": 14.1875,
+   "observed_label_clears_14_with_half_code": true
+  },
+  "R19": {
+   "signed_label_dn": 19.2162,
+   "left_guide_dn": 33.5834,
+   "right_guide_dn": 6.3266,
+   "weak_guide_dn": 6.3266,
+   "tap_codes": {
+    "left_light_tap": 138.0,
+    "right_light_tap": 50.0,
+    "dark_tap": 30.0
+   },
+   "r_hat": 0.84375,
+   "r_half_code_band": [
+    0.835938,
+    0.85098
+   ],
+   "r_band_from_left_guide": [
+    0.819106,
+    0.861112
+   ],
+   "r_band_from_right_guide": [
+    0.83778,
+    0.845693
+   ],
+   "guide_bands_overlap_tap_band": true,
+   "swap_verdict": "in-place-only",
+   "worst_case_label_magnitude_at_this_r_dn": 16.8125,
+   "observed_label_clears_14_with_half_code": true
+  }
+ }
+}
