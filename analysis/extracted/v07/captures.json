@@ -1,0 +1,621 @@
+{
+  "schema": "delayatlas-intake-v1",
+  "label": "Synthetic line-card visit 7",
+  "captures": [
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -15.000 µm",
+        "captured_at": "2026-11-30T15:00:00+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-00.png",
+      "support": "masks/support-00.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -14.250 µm",
+        "captured_at": "2026-11-30T15:00:02+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-01.png",
+      "support": "masks/support-01.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -13.500 µm",
+        "captured_at": "2026-11-30T15:00:04+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-02.png",
+      "support": "masks/support-02.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -12.750 µm",
+        "captured_at": "2026-11-30T15:00:06+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-03.png",
+      "support": "masks/support-03.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -12.000 µm",
+        "captured_at": "2026-11-30T15:00:08+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-04.png",
+      "support": "masks/support-04.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -11.250 µm",
+        "captured_at": "2026-11-30T15:00:10+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-05.png",
+      "support": "masks/support-05.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -10.500 µm",
+        "captured_at": "2026-11-30T15:00:12+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-06.png",
+      "support": "masks/support-06.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -9.750 µm",
+        "captured_at": "2026-11-30T15:00:14+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-07.png",
+      "support": "masks/support-07.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -9.000 µm",
+        "captured_at": "2026-11-30T15:00:16+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-08.png",
+      "support": "masks/support-08.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -8.250 µm",
+        "captured_at": "2026-11-30T15:00:18+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-09.png",
+      "support": "masks/support-09.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -7.500 µm",
+        "captured_at": "2026-11-30T15:00:20+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-10.png",
+      "support": "masks/support-10.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -6.750 µm",
+        "captured_at": "2026-11-30T15:00:22+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-11.png",
+      "support": "masks/support-11.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -6.000 µm",
+        "captured_at": "2026-11-30T15:00:24+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-12.png",
+      "support": "masks/support-12.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -5.250 µm",
+        "captured_at": "2026-11-30T15:00:26+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-13.png",
+      "support": "masks/support-13.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -4.500 µm",
+        "captured_at": "2026-11-30T15:00:28+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-14.png",
+      "support": "masks/support-14.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -3.750 µm",
+        "captured_at": "2026-11-30T15:00:30+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-15.png",
+      "support": "masks/support-15.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -3.000 µm",
+        "captured_at": "2026-11-30T15:00:32+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-16.png",
+      "support": "masks/support-16.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -2.250 µm",
+        "captured_at": "2026-11-30T15:00:34+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-17.png",
+      "support": "masks/support-17.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -1.500 µm",
+        "captured_at": "2026-11-30T15:00:36+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-18.png",
+      "support": "masks/support-18.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · -0.750 µm",
+        "captured_at": "2026-11-30T15:00:38+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-19.png",
+      "support": "masks/support-19.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +0.000 µm",
+        "captured_at": "2026-11-30T15:00:40+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-20.png",
+      "support": "masks/support-20.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +0.750 µm",
+        "captured_at": "2026-11-30T15:00:42+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-21.png",
+      "support": "masks/support-21.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +1.500 µm",
+        "captured_at": "2026-11-30T15:00:44+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-22.png",
+      "support": "masks/support-22.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +2.250 µm",
+        "captured_at": "2026-11-30T15:00:46+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-23.png",
+      "support": "masks/support-23.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +3.000 µm",
+        "captured_at": "2026-11-30T15:00:48+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-24.png",
+      "support": "masks/support-24.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +3.750 µm",
+        "captured_at": "2026-11-30T15:00:50+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-25.png",
+      "support": "masks/support-25.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +4.500 µm",
+        "captured_at": "2026-11-30T15:00:52+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-26.png",
+      "support": "masks/support-26.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +5.250 µm",
+        "captured_at": "2026-11-30T15:00:54+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-27.png",
+      "support": "masks/support-27.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +6.000 µm",
+        "captured_at": "2026-11-30T15:00:56+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-28.png",
+      "support": "masks/support-28.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +6.750 µm",
+        "captured_at": "2026-11-30T15:00:58+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-29.png",
+      "support": "masks/support-29.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +7.500 µm",
+        "captured_at": "2026-11-30T15:01:00+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-30.png",
+      "support": "masks/support-30.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +8.250 µm",
+        "captured_at": "2026-11-30T15:01:02+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-31.png",
+      "support": "masks/support-31.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +9.000 µm",
+        "captured_at": "2026-11-30T15:01:04+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-32.png",
+      "support": "masks/support-32.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +9.750 µm",
+        "captured_at": "2026-11-30T15:01:06+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-33.png",
+      "support": "masks/support-33.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +10.500 µm",
+        "captured_at": "2026-11-30T15:01:08+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-34.png",
+      "support": "masks/support-34.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +11.250 µm",
+        "captured_at": "2026-11-30T15:01:10+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-35.png",
+      "support": "masks/support-35.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +12.000 µm",
+        "captured_at": "2026-11-30T15:01:12+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-36.png",
+      "support": "masks/support-36.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +12.750 µm",
+        "captured_at": "2026-11-30T15:01:14+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-37.png",
+      "support": "masks/support-37.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +13.500 µm",
+        "captured_at": "2026-11-30T15:01:16+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-38.png",
+      "support": "masks/support-38.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +14.250 µm",
+        "captured_at": "2026-11-30T15:01:18+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-39.png",
+      "support": "masks/support-39.png"
+    },
+    {
+      "metadata": {
+        "name": "Teaching visit 7 · +15.000 µm",
+        "captured_at": "2026-11-30T15:01:20+00:00",
+        "instrument": "Programmatic teaching step stage",
+        "orientation": "upright",
+        "light_mode": "transmitted",
+        "mm_per_pixel": 0.025,
+        "specimen_kind": "interferogram",
+        "specimen_part": "science",
+        "notes": "Clearly labelled synthetic optical detector images for the teaching line-card commission."
+      },
+      "photo": "photos/capture-40.png",
+      "support": "masks/support-40.png"
+    }
+  ]
+}

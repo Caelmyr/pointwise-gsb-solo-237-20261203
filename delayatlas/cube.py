@@ -6,7 +6,7 @@ import numpy as np
 from scipy.ndimage import label
 
 from .scans import Scan, aperture, coordinate
-from .spectra import transforms, window_name
+from .spectra import resolve_weights, transforms, window_name
 from .values import InputError, integer, rounded, value_range
 
 
@@ -59,7 +59,12 @@ class SpatialSpectrum:
         step=scan.step()
         measured=np.stack([item.frame.rgb[region.slices].mean(axis=2) for item in scan.exposures])
         valid=scan.common_support()[region.slices]
-        axis,coefficient=transforms(measured,scan.paths,step,window_name(options),CUBE_FFT)
+        count=len(scan.exposures)
+        if options.get("window")=="common" or options.get("common_weights") is not None:
+            weights,label=resolve_weights(count,options)
+            axis,coefficient=transforms(measured,scan.paths,step,label,CUBE_FFT,weights=weights)
+        else:
+            axis,coefficient=transforms(measured,scan.paths,step,window_name(options),CUBE_FFT)
         return cls(scan,region,valid,axis,np.abs(coefficient))
 
     def observed_band(self,lower,upper):

@@ -290,7 +290,7 @@ async function listSpots() {
 }
 function configureField(key, initial) {
   const label = make("label", itemLabel(key), "field");
-  const options = {window:["hann","rectangular"], descriptor:["blue_trace","copper_tone","shade"], model:["translation","rigid","affine"], palette:Object.keys(palettes)};
+  const options = {window:["hann","rectangular","common"], descriptor:["blue_trace","copper_tone","shade"], model:["translation","rigid","affine"], palette:Object.keys(palettes)};
   const entry = options[key] ? make("select") : make("input");
   if (options[key]) entry.append(...options[key].map(value => option(value,value)));
   if (typeof initial === "number") {
@@ -324,6 +324,8 @@ function updateFields() {
     "alias-witness":"Choose two independent visits with different encoded increments to test whether the coarse line is folded.",
     "repeat-spectrum":"Choose a base and independent return. The check compares spectral phase at signed zero and modulation.",
     "aperture-budget":"Compare originally acquired apertures, windows and steps against frequency, width and exposure limits.",
+    "common-apodization-folio":"One adopted nonnegative symmetric unit-sum window is applied to every card site. Choose the originating visit; the folio reports which promises it certifies and the measured cost.",
+    "folio-return":"Choose the originating visit and one independent return. Every promised line is rechecked at its own native site under the same adopted window; a strong line never certifies a missing weak one and gaps stay unproven.",
   }[operation()] || instructions[tool.drawing];
   element("parameter-fields").replaceChildren(...Object.entries(tool.defaults).map(([field, value]) => configureField(field,value)));
   element("advanced").value = "";
@@ -505,11 +507,114 @@ function opticalChart(profile) {
   if (profile.reference_label) figure.append(make("figcaption","Blue: full measured aperture. Rust: "+profile.reference_label+"."));
   return figure;
 }
+function verdictBanner(held, heldText, failedText) {
+  const node = make("p", held ? heldText : failedText, "verdict " + (held ? "verdict-ok" : "verdict-warn"));
+  return node;
+}
+function folioCriteria(card) {
+  const block = make("div", undefined, "folio-card");
+  const fine = card.doublet, weak = card.weak_line;
+  block.append(verdictBanner(weak.weak_line_promise_held,
+    "Weak-line promise HELD: the 4-DN 0.57 line is supported against a ≤ 1 DN strong-line leakage floor.",
+    "Weak-line promise NOT held on these originals."));
+  block.append(verdictBanner(fine.fine_doublet_promise_held,
+    "Fine-doublet promise HELD: two narrow actual responses pass every doublet margin.",
+    "Fine-doublet promise NOT fully held: the two lines stay distinct but the strict side-ratio margin is exceeded."));
+  const rows = [
+    ["Reference gain at 0.47 (DN)", card.reference_gain_dn, card.reference_gain_in_band, card.reference_gain_band.join(" – ")],
+    ["Reference leakage max (DN)", card.reference_leakage_max_dn, card.reference_leakage_within_cap, "≤ " + card.reference_leakage_cap_dn + " at " + card.reference_leakage_at_per_um],
+    ["Doublet 0.45/0.49 response (DN)", fine.response_0p45_dn + " / " + fine.response_0p49_dn, fine.reference_response_within_cap, "≤ " + fine.reference_response_cap_dn],
+    ["Doublet centers 0.265 / 0.345 (DN)", fine.center_0p265_dn + " / " + fine.center_0p345_dn, fine.centers_above_minimum, "≥ " + fine.center_minimum_dn.join(" / ")],
+    ["Worst doublet side/center ratio", Math.max(...Object.values(fine.side_to_center_ratios)), fine.side_ratio_within_cap, "≤ " + fine.side_ratio_cap],
+    ["Two distinct actual doublet peaks", fine.two_distinct_actual_peaks ? "yes" : "no", fine.two_distinct_actual_peaks, "0.265 and 0.345 separately resolved"],
+    ["Weak peak at 0.57 (DN)", weak.detected_peak ? weak.detected_peak.magnitude_dn : "none", weak.peak_above_minimum, "≥ " + weak.minimum_peak_dn + " within ±" + weak.location_tolerance_per_um],
+  ];
+  const table = make("table");
+  table.append(make("tr"));
+  table.querySelector("tr").append(make("th", "Card check"), make("th", "Measured"), make("th", "Pass"), make("th", "Card margin"));
+  for (const [name, value, pass, margin] of rows) {
+    const tr = make("tr");
+    tr.append(make("td", name), make("td", valueLabel(value)),
+      make("td", pass ? "pass" : "fail", pass ? "pass" : "fail"), make("td", margin));
+    table.append(tr);
+  }
+  block.append(table);
+  const peakDetail = make("details");
+  peakDetail.append(make("summary", "Resolved doublet and weak-line peak detail"));
+  const detail = make("div", undefined, "table-scroll");
+  const dt = make("table");
+  dt.append(make("tr"));
+  dt.querySelector("tr").append(make("th", "Feature"), make("th", "Wavenumber"), make("th", "DN"), make("th", "Offset"));
+  for (const [label, peak] of [["Doublet peak 1", fine.peak_near_0p265], ["Doublet peak 2", fine.peak_near_0p345], ["Weak-line peak", weak.detected_peak]]) {
+    const tr = make("tr");
+    tr.append(make("td", label), make("td", peak ? peak.sigma_per_um : "—"),
+      make("td", peak ? peak.magnitude_dn : "—"), make("td", peak ? peak.offset_per_um : "—"));
+    dt.append(tr);
+  }
+  detail.append(dt);
+  peakDetail.append(detail);
+  block.append(peakDetail);
+  return block;
+}
+function returnVerdictTable(report) {
+  const block = make("div", undefined, "folio-card");
+  const stat = report.statistics;
+  block.append(verdictBanner(stat.every_promised_line_present,
+    "Every promised line is present on this independent return under the adopted window.",
+    stat.any_line_unproven
+      ? "At least one promised line is unproven because required native observations are missing."
+      : "At least one promised line is not established on this independent return."));
+  for (const [site, detail] of Object.entries(report.return_verdicts)) {
+    const section = make("details");
+    section.open = true;
+    const summary = make("summary", `${site} · native (${detail.xy.join(", ")})${detail.missing_exposures ? " · " + detail.missing_exposures + " missing exposures" : ""}`);
+    section.append(summary);
+    const table = make("table");
+    table.append(make("tr"));
+    table.querySelector("tr").append(make("th", "Target /µm"), make("th", "Status"),
+      make("th", "Detected peak"), make("th", "Exact DN"), make("th", "Phase °"), make("th", "Note"));
+    for (const line of detail.lines) {
+      const tr = make("tr");
+      const peak = line.detected_peak;
+      tr.append(make("td", line.target_per_um),
+        make("td", line.status, "status " + line.status.replace("_", "-")),
+        make("td", peak ? `${peak.sigma_per_um} (${peak.magnitude_dn} DN)` : "—"),
+        make("td", line.exact_response ? line.exact_response.magnitude_dn : "—"),
+        make("td", line.exact_response ? line.exact_response.phase_deg : "—"),
+        make("td", line.reason || ""));
+      table.append(tr);
+    }
+    section.append(table);
+    block.append(section);
+  }
+  return block;
+}
+function windowTable(report) {
+  const details = make("details");
+  details.append(make("summary", "Adopted common window · one weight per original OPD (" + report.common_window_weights.length + ")"));
+  const wrap = make("div", undefined, "table-scroll");
+  const table = make("table");
+  table.append(make("tr"));
+  table.querySelector("tr").append(make("th", "OPD µm"), make("th", "Weight"), make("th", "Original"));
+  for (const row of report.weight_by_original) {
+    const tr = make("tr");
+    tr.append(make("td", row.recorded_opd_um), make("td", row.common_weight), make("td", row.source_name));
+    table.append(tr);
+  }
+  wrap.append(table);
+  details.append(wrap);
+  return details;
+}
 function reportData(target, report, showDecision = true) {
   const result = [];
   if (report.legend) result.push(make("p",report.legend));
   if (showDecision && report.decision?.reason) result.push(make("p",report.decision.reason));
+  if (report.card_criteria) result.push(folioCriteria(report.card_criteria));
+  if (report.return_verdicts) result.push(returnVerdictTable(report));
+  if (report.weight_by_original) result.push(windowTable(report));
   if (report.spectral_profile) result.push(opticalChart(report.spectral_profile));
+  if (report.doublet_profile) result.push(opticalChart(report.doublet_profile));
+  if (report.reference_profile) result.push(opticalChart(report.reference_profile));
   if (report.interferogram) result.push(opticalChart({
     axis:report.interferogram.map(row => row.recorded_opd_um),
     amplitude:report.interferogram.map(row => row.detector_dn),

@@ -7,7 +7,7 @@ import numpy as np
 from scipy.signal import find_peaks, peak_widths
 
 from .scans import Scan, aperture, coordinate, native_plane, visits
-from .values import InputError, finite_list, member, rounded, value_range
+from .values import InputError, finite_list, member, rounded, sequence, value_range
 
 
 LOCAL_FFT=4096
@@ -50,16 +50,51 @@ class Spectrum:
 
 
 def window_name(options):
-    return member(options.get("window","hann"),("hann","rectangular"),"Apodization")
+    return member(options.get("window","hann"),("hann","rectangular","common"),"Apodization")
 
 
 def window_weights(count,window):
     return np.hanning(count) if window=="hann" else np.ones(count)
 
 
-def transforms(values,paths,step,window,nfft):
+def resolve_weights(count,options):
+    """Return the actual weight array and its label.
+
+    Backward compatible: without a common window the existing Hann/rectangular behaviour is
+    unchanged. Selecting ``window == "common"`` reuses the adopted folio window (or an explicit
+    ``common_weights`` array); it is one nonnegative symmetric unit-sum weight per OPD and is
+    reused unchanged for every site and every return.
+    """
+    explicit=options.get("common_weights")
+    if explicit is None and options.get("window")=="common":
+        from .apodization import ADOPTED_WEIGHTS
+        explicit=ADOPTED_WEIGHTS
+    if explicit is not None:
+        values=sequence(explicit,"Common window weights",count,count)
+        try:
+            weights=np.asarray([float(value) for value in values],dtype=float)
+        except (TypeError,ValueError) as exc:
+            raise InputError("Every common window weight must be a real number.") from exc
+        if not np.isfinite(weights).all() or np.any(weights<0):
+            raise InputError("The common window must be finite and nonnegative at every OPD.")
+        if not np.allclose(weights,weights[::-1],atol=1e-9):
+            raise InputError("The common window must be symmetric about the actual zero OPD.")
+        total=float(weights.sum())
+        if total<=0 or abs(total-1)>1e-6:
+            raise InputError("The common window weights must sum to one.")
+        if abs(total-1)>1e-10:
+            weights=weights/total
+        return weights,"common"
+    window=window_name(options)
+    return window_weights(count,window),window
+
+
+def transforms(values,paths,step,window,nfft,weights=None):
     count=len(paths)
-    w=window_weights(count,window)
+    if weights is None:
+        w=window_weights(count,window)
+    else:
+        w=weights
     broadcast=w.reshape((count,)+(1,)*(values.ndim-1))
     total=w.sum()
     centre=np.sum(values*broadcast,axis=0)/total
@@ -76,9 +111,9 @@ def local_spectrum(scan,x,y,settings):
     measured=scan.observed(x,y)
     if not np.isfinite(measured).all():
         raise InputError("This detector position lost real OPD observations. Use Original interferogram to recover their names.")
-    window=window_name(settings)
-    axis,coefficients=transforms(measured,scan.paths,step,window,LOCAL_FFT)
-    return Spectrum(axis,coefficients,step,1/(len(measured)*step),window)
+    weights,label=resolve_weights(len(measured),settings)
+    axis,coefficients=transforms(measured,scan.paths,step,label,LOCAL_FFT,weights=weights)
+    return Spectrum(axis,coefficients,step,1/(len(measured)*step),label)
 
 
 def minimum_line(options):
@@ -205,6 +240,42 @@ def shared_phase(scan,measurements,sigma,window):
     return degrees(np.angle(np.sum((measurements-baseline)*weights*lock)))
 
 
+def common_phase(scan,measurements,sigma,weights):
+    """Card-convention phase using the independently read per-exposure background and adopted window."""
+    from .apodization import background_series
+    modulation=measurements-background_series(scan)
+    lock=np.exp(-2j*np.pi*sigma*scan.paths)
+    return degrees(np.angle(np.sum(weights*modulation*lock)))
+
+
+def _card_spectrum_lines(scan,x,y,options,floor):
+    """Card-convention spectrum (background-subtracted weighted sum) peaks at one site."""
+    from .apodization import local_maxima, modulation_series, reporting_grid, weighted_spectrum
+    weights,_=resolve_weights(len(scan.exposures),options)
+    sigmas=reporting_grid()
+    coefficients=weighted_spectrum(weights,modulation_series(scan,x,y),scan.paths,sigmas)
+    amplitude=np.abs(coefficients)
+    delta=sigmas[1]-sigmas[0]
+    indices=[int(i) for i in local_maxima(amplitude) if amplitude[i]>=floor]
+    widths=peak_widths(amplitude,indices,rel_height=.5)[0] if indices else []
+    rows=[{"index":i,"sigma_per_um":rounded(sigmas[i],7),"magnitude_dn":rounded(amplitude[i],5),
+           "half_prominence_width_per_um":rounded(width*delta,7),
+           "phase_deg":rounded(degrees(np.angle(coefficients[i])),4)}
+          for i,width in zip(indices,widths,strict=True)]
+    return sigmas,rows
+
+
+def _card_dominant(scan,x,y,options,floor):
+    _,rows=_card_spectrum_lines(scan,x,y,options,floor)
+    return max(rows,key=lambda row:row["magnitude_dn"],default=None)
+
+
+def _card_observed(scan,x,y,options,target,floor,tolerance):
+    _,rows=_card_spectrum_lines(scan,x,y,options,floor)
+    near=[row for row in rows if abs(row["sigma_per_um"]-target)<=tolerance]
+    return min(near,key=lambda row:abs(row["sigma_per_um"]-target)) if near else None
+
+
 def phase_return(local,remote,first_phase,second_phase,variance,amplitude_ratio):
     difference=abs((second_phase-first_phase+180)%360-180)
     amplitude=abs(remote["magnitude_dn"]-local["magnitude_dn"])/local["magnitude_dn"]
@@ -227,20 +298,35 @@ def repeat_spectrum(frames,options):
         report={"statistics":{**statistics,"matched":False},"eligibility":{"eligible":False},
                 "legend":"At least one original visit has no observation at this native point. The return cannot be tested."}
     else:
-        a=local_spectrum(base,x,y,options)
-        b=local_spectrum(repeat,x,y,options)
+        common_mode=options.get("window")=="common" or options.get("common_weights") is not None
         floor=minimum_line(options)
-        local=a.dominant(floor)
-        remote=b.observed_line(local["sigma_per_um"],floor,max(a.aperture,b.aperture)*.65) if local else None
+        if common_mode:
+            # Full card convention: background-subtracted weighted sum for magnitude and phase.
+            local=_card_dominant(base,x,y,options,floor)
+            remote=_card_observed(repeat,x,y,options,local["sigma_per_um"],floor,
+                                  max(1/(len(base.exposures)*base.step()),
+                                      1/(len(repeat.exposures)*repeat.step()))*.65) if local else None
+        else:
+            a=local_spectrum(base,x,y,options)
+            b=local_spectrum(repeat,x,y,options)
+            local=a.dominant(floor)
+            remote=b.observed_line(local["sigma_per_um"],floor,max(a.aperture,b.aperture)*.65) if local else None
         if remote:
             sigma=local["sigma_per_um"]
-            first_phase=shared_phase(base,first,sigma,a.window)
-            second_phase=shared_phase(repeat,second,sigma,b.window)
+            if common_mode:
+                weights,_=resolve_weights(len(base.exposures),options)
+                first_phase=common_phase(base,first,sigma,weights)
+                second_phase=common_phase(repeat,second,sigma,weights)
+            else:
+                first_phase=shared_phase(base,first,sigma,a.window)
+                second_phase=shared_phase(repeat,second,sigma,b.window)
             comparison=phase_return(local,remote,first_phase,second_phase,tolerance,amplitude)
         else:
             comparison={"matched":False}
         report={"statistics":statistics|comparison,"base_line":local,"repeat_line":remote,
-                "spectral_profile":a.profile(),"eligibility":{"eligible":bool(remote)},
+                "spectral_profile":local_spectrum(base,x,y,options).profile(),"eligibility":{"eligible":bool(remote)},
                 "legend":"Phases are referenced to signed OPD zero. A magnitude agreement alone leaves path alignment unverified."}
+        if common_mode:
+            report["apodization"]="common"
     report["basis_originals"]={"base":base.observations(x,y),"repeat":repeat.observations(x,y)}
     return report,native_plane(base,x=x,y=y)

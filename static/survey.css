@@ -178,3 +178,17 @@ a{color:#83412c}
 .spectral-figure{margin:9px 0;padding:6px;background:#f2f7f9;border:1px solid #cadde1;border-radius:3px}
 .spectral-figure canvas{width:100%;height:auto;display:block;max-width:620px}
 .spectral-figure figcaption{margin:4px 8px;font-size:11px;color:var(--soft)}
+
+/* Common-apodization folio verdict blocks. */
+.folio-card{margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+.folio-card details{margin:8px 0}
+.folio-card table{width:100%;border-collapse:collapse;font-size:12px;margin:6px 0}
+.folio-card th,.folio-card td{border:1px solid var(--line);padding:5px 7px;text-align:left}
+.verdict{margin:8px 0;padding:8px 10px;border-radius:5px;font-weight:600;font-size:13px}
+.verdict-ok{background:#dcefdd;border:1px solid #7fbf86;color:#225c2c}
+.verdict-warn{background:#fbe7d6;border:1px solid #d59a6a;color:#7a3d17}
+.folio-card td.pass{color:#22702f;font-weight:700}
+.folio-card td.fail{color:#9a3417;font-weight:700}
+.status-present{color:#22702f;font-weight:700}
+.status-not-established{color:#9a3417;font-weight:700}
+.status-unknown{color:#8a6d1f;font-weight:700}

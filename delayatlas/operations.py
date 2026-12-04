@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from . import colour, colour_change, cover, contours, cube, lineaments, native_check, optical_quality, planning, quality, reflectance, registration, render, scale, scans, spectra, stage, texture, transects
+from . import apodization, colour, colour_change, cover, contours, cube, lineaments, native_check, optical_quality, planning, quality, reflectance, registration, render, scale, scans, spectra, stage, texture, transects
 from .store import hash_data, json_text
 from .values import InputError, mapping, record_id, sequence
 
@@ -71,6 +71,10 @@ TOOLS = OrderedDict([
     ("repeat-spectrum", Operation("Verify phase and modulation on an independent return", "Spectral qualification",18,84,"point",
                                   spectra.repeat_spectrum,COORDINATE|SPECTRAL|{"maximum_phase_change_deg":35,
                                   "maximum_relative_magnitude_change":.12},"selection","degrees",2)),
+    ("common-apodization-folio", Operation("Adopt one common-apodization spectrum folio", "Spectral qualification",9,42,"none",
+                                           apodization.common_apodization_folio,{},"selection","cycles / µm",1)),
+    ("folio-return", Operation("Verify adopted folio lines on an independent return", "Spectral qualification",18,84,"none",
+                               apodization.folio_return_verification,{},"selection","cycles / µm",2)),
     ("aperture-budget", Operation("Compare measured aperture policies within an exposure budget", "Spectral qualification",18,84,"point",
                                    planning.aperture_budget,SPECTRAL|{"x":48,"y":43,"target_low_per_um":.265,
                                    "target_high_per_um":.345,"required_upper_wavenumber_per_um":.59,
